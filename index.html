@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成为情趣试用员 | 悦隐社品牌官网 真实体验官计划</title>
+<meta name="description" content="悦隐社推出「成为情趣试用员」长期计划，面向成年用户招募产品体验官，公开透明地分享真实使用反馈，帮助品牌打磨更安全、更贴心的亲密生活用品。">
+<meta name="keywords" content="成为情趣试用员,情趣试用员,情趣用品体验官,成人用品试用">
+<link rel="canonical" href="https://www.yueyinshe.example/">
+<meta property="og:title" content="成为情趣试用员 | 悦隐社真实体验官计划">
+<meta property="og:description" content="加入悦隐社情趣试用员计划，用真实反馈参与产品迭代，一起把亲密生活用品做得更靠谱。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#3b3a6b">
+<style>
+:root{
+  --brand:#4b4a8f;
+  --brand-deep:#33325f;
+  --accent:#e0736c;
+  --accent-soft:#f7e4e1;
+  --mint:#4f9d8c;
+  --ink:#22223a;
+  --ink-soft:#4a4a63;
+  --line:#dcdcec;
+  --bg:#f6f6fb;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(51,50,95,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,246,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-deep);letter-spacing:.02em}
+.logo .dot{width:.72rem;height:.72rem;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--brand));display:inline-block}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-soft);letter-spacing:.14em}
+.nav-toggle{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer}
+nav.main ul{display:flex;gap:.35rem;list-style:none;align-items:center}
+nav.main a{display:inline-block;padding:.45rem .7rem;border-radius:9px;font-size:.93rem;color:var(--ink-soft);font-weight:500}
+nav.main a:hover,nav.main a:focus-visible{background:var(--accent-soft);color:var(--brand-deep);text-decoration:none}
+.btn{
+  display:inline-block;border:none;cursor:pointer;font-size:.95rem;font-weight:600;
+  padding:.72rem 1.4rem;border-radius:999px;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#6a68b8);color:#fff;box-shadow:0 8px 20px rgba(75,74,143,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 12px 26px rgba(75,74,143,.36);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1.5px solid var(--brand)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand);color:#fff;text-decoration:none;transform:translateY(-2px)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  background:
+    radial-gradient(700px 320px at 88% 8%,rgba(224,115,108,.16),transparent 70%),
+    radial-gradient(600px 300px at 4% 88%,rgba(79,157,140,.14),transparent 70%),
+    linear-gradient(180deg,#fbfbfe,#f0f0f8);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:.16em;color:var(--mint);font-weight:700;background:#e6f3ef;padding:.35rem .85rem;border-radius:999px;margin-bottom:1rem}
+h1{font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.22;letter-spacing:-.01em;color:var(--brand-deep);font-weight:800}
+h1 .hl{background:linear-gradient(180deg,transparent 62%,rgba(224,115,108,.32) 62%);padding:0 .1em}
+.hero p.lead{margin-top:1rem;font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:1.7rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem 2.2rem;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft)}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3.4}
+.hero-figure figcaption{
+  position:absolute;left:.9rem;bottom:.9rem;right:.9rem;background:rgba(255,255,255,.92);
+  border-radius:12px;padding:.6rem .85rem;font-size:.8rem;color:var(--ink-soft);backdrop-filter:blur(6px)
+}
+
+/* common section */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:46rem;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.sec-head .tag{font-size:.78rem;font-weight:700;letter-spacing:.18em;color:var(--accent);text-transform:uppercase}
+h2{font-size:clamp(1.45rem,3vw,2.1rem);color:var(--brand-deep);line-height:1.3;margin-top:.5rem;letter-spacing:-.01em}
+h3{font-size:1.1rem;color:var(--brand-deep);margin-bottom:.5rem;line-height:1.45}
+.sec-head p{margin-top:.8rem;color:var(--ink-soft)}
+.alt-bg{background:#fff;border-block:1px solid var(--line)}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;box-shadow:0 4px 14px rgba(51,50,95,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9c8e6}
+.card .ico{
+  width:2.7rem;height:2.7rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--brand);font-weight:800;margin-bottom:.9rem;font-size:1.05rem
+}
+.card p{color:var(--ink-soft);font-size:.94rem}
+.card ul{margin:.6rem 0 0 1.1rem;color:var(--ink-soft);font-size:.92rem}
+.card li{margin-bottom:.25rem}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.2rem 1.3rem;transition:border-color .2s,transform .2s;
+}
+.step:hover{border-color:var(--brand);transform:translateY(-3px)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  display:inline-block;font-weight:800;color:var(--accent);font-size:.95rem;letter-spacing:.1em;margin-bottom:.5rem
+}
+.step h3{font-size:1rem}
+.step p{font-size:.9rem;color:var(--ink-soft)}
+
+/* filter / news */
+.toolbar{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;cursor:pointer;font-family:inherit;transition:all .18s
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(75,74,143,.25)}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .4rem .35rem 1rem;min-width:min(20rem,100%)}
+.search-box input{border:none;outline:none;font-family:inherit;font-size:.92rem;flex:1;background:transparent;color:var(--ink);min-width:6rem}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.5rem 1rem;font-size:.86rem;cursor:pointer;font-family:inherit;font-weight:600}
+.search-box button:hover{background:var(--brand-deep)}
+.feed{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.post{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.post:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.post img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.post-body{padding:1.1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.post-meta{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;font-size:.76rem;color:var(--ink-soft)}
+.badge{background:var(--accent-soft);color:#a8493f;border-radius:999px;padding:.15rem .6rem;font-weight:600}
+.badge.mint{background:#e6f3ef;color:#2f6f62}
+.post h3{font-size:1.02rem}
+.post p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.post-actions{display:flex;gap:.6rem;align-items:center;padding-top:.4rem;border-top:1px dashed var(--line);margin-top:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .18s
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c04a41;font-weight:600}
+.icon-btn.saved{background:#e6f3ef;border-color:var(--mint);color:#2f6f62;font-weight:600}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2.6rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;border:1px solid var(--line)}
+.ticks{list-style:none;margin-top:1rem;display:grid;gap:.7rem}
+.ticks li{position:relative;padding-left:1.8rem;color:var(--ink-soft);font-size:.95rem}
+.ticks li::before{content:"✓";position:absolute;left:0;top:0;width:1.25rem;height:1.25rem;border-radius:50%;background:#e6f3ef;color:var(--mint);font-size:.78rem;display:grid;place-items:center;font-weight:800}
+
+/* faq */
+.faq{max-width:50rem;margin-inline:auto;display:grid;gap:.8rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 1.1rem;
+  transition:border-color .2s,box-shadow .2s
+}
+details[open]{border-color:#c2c1e2;box-shadow:0 6px 18px rgba(51,50,95,.07)}
+summary{
+  cursor:pointer;list-style:none;padding:1rem 0;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.98rem
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;color:var(--accent);flex-shrink:0;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 1.1rem;color:var(--ink-soft);font-size:.93rem}
+
+/* cta */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),#4b4a8f 60%,#5d5bb0);
+  color:#fff;border-radius:24px;padding:clamp(2rem,5vw,3.4rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center;
+  box-shadow:0 18px 40px rgba(51,50,95,.28);
+}
+.cta-band h2{color:#fff;margin-top:.3rem}
+.cta-band p{color:#d9d8f0;margin-top:.7rem;font-size:.96rem}
+.cta-band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.cta-band .btn-ghost:hover{background:#fff;color:var(--brand-deep)}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:flex-end}
+.cta-actions .btn-primary{background:linear-gradient(135deg,var(--accent),#ef948d);box-shadow:0 10px 24px rgba(224,115,108,.4)}
+.cta-actions .btn-primary:hover{box-shadow:0 14px 30px rgba(224,115,108,.5)}
+
+/* footer */
+footer.site{background:#1f1f33;color:#c9c8dd;padding:3rem 0 1.6rem;margin-top:clamp(2rem,5vw,3.4rem)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+footer.site h3{color:#fff;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.04em}
+footer.site a{color:#c9c8dd;font-size:.9rem}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;display:grid;gap:.45rem}
+footer.site p{font-size:.86rem;color:#a4a3bd;line-height:1.85}
+.foot-brand .logo{color:#fff}
+.foot-brand .logo small{color:#a4a3bd}
+.foot-bottom{border-top:1px solid #34334c;margin-top:2.2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;font-size:.8rem;color:#8d8caa}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;box-shadow:0 10px 26px rgba(0,0,0,.25)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 8px 20px rgba(75,74,143,.35);opacity:0;transform:translateY(12px);pointer-events:none;transition:all .25s;z-index:80
+}
+#toTop.show{opacity:1;transform:none;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep)}
+.modal{
+  position:fixed;inset:0;background:rgba(28,28,45,.55);display:none;place-items:center;padding:1.2rem;z-index:95
+}
+.modal.open{display:grid}
+.modal-card{background:#fff;border-radius:20px;padding:1.8rem;width:min(34rem,100%);box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;max-height:86vh;overflow:auto}
+.modal-card h3{font-size:1.15rem;margin-bottom:.6rem}
+.modal-card p{color:var(--ink-soft);font-size:.93rem}
+.modal-close{position:absolute;right:.9rem;top:.7rem;border:none;background:var(--bg);width:2rem;height:2rem;border-radius:50%;cursor:pointer;font-size:1rem;color:var(--ink-soft)}
+.modal-card form{display:grid;gap:.8rem;margin-top:1rem}
+.modal-card label{font-size:.85rem;font-weight:600;color:var(--brand-deep)}
+.modal-card input,.modal-card select,.modal-card textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;font-size:.92rem;background:#fbfbfe;color:var(--ink)
+}
+.modal-card textarea{resize:vertical;min-height:5rem}
+.modal-card .hint{font-size:.78rem;color:var(--ink-soft)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1;max-width:36rem}
+  .grid-3,.feed{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-block}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:0 14px 26px rgba(51,50,95,.12);
+    padding:.6rem 4vw 1rem
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;align-items:stretch;gap:.15rem}
+  nav.main a{padding:.7rem .8rem;border-radius:10px}
+  .nav-bar{position:relative}
+  .grid-3,.grid-2,.feed,.steps,.split{grid-template-columns:1fr}
+  .split img{order:-1}
+  .hero-stats{gap:1rem 1.6rem}
+  .search-box{min-width:100%}
+  .foot-grid{grid-template-columns:1fr}
+  .cta-band{border-radius:18px}
+  #toTop{right:.9rem;bottom:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo">
+      <span class="dot" aria-hidden="true"></span>
+      <span>悦隐社<small>YUEYIN · 亲密生活研究所</small></span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="main" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#plan">计划说明</a></li>
+        <li><a href="#steps">参与流程</a></li>
+        <li><a href="#feed">体验手记</a></li>
+        <li><a href="#standard">选品标准</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join" class="btn btn-primary" style="padding:.5rem 1.1rem;font-size:.88rem">申请加入</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">长期开放 · 成年用户专属计划</span>
+      <h1 id="hero-title">成为情趣试用员，<span class="hl">把真实体验变成产品的一部分</span></h1>
+      <p class="lead">悦隐社从 2019 年起持续运营用户体验官项目，累计收到两万余份真实试用反馈。我们希望招募愿意认真记录、坦诚表达的情趣试用员，用可追溯的体验笔记参与产品打磨，让亲密生活用品回归安全、舒适与尊重。</p>
+      <div class="hero-actions">
+        <a href="#join" class="btn btn-primary">立即申请成为试用员</a>
+        <a href="#feed" class="btn btn-ghost">看看体验手记</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>21,400+</b><span>份有效试用反馈</span></div>
+        <div><b>96%</b><span>试用员愿意再次参与</span></div>
+        <div><b>30 天</b><span>体验周期与回访机制</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=70" alt="情趣试用员在安静书桌前整理产品体验记录的工作场景" width="900" height="765" loading="eager">
+      <figcaption>体验笔记会经过脱敏整理，只保留与产品改进相关的描述。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="plan" aria-labelledby="plan-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Why Us</span>
+      <h2 id="plan-title">为什么要做情趣试用员</h2>
+      <p>亲密生活用品不同于普通消费品，它涉及体感、卫生、材质与心理感受四个维度。只靠实验室数据无法还原真实体验，所以我们把「成为情趣试用员」做成一项长期机制，让用户的真实声音进入设计流程。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="ico" aria-hidden="true">体</div>
+        <h3>体感反馈不可替代</h3>
+        <p>震动频率、贴合曲线、握持重量这些细节，只有长期使用才能给出判断。情趣试用员需要按周记录使用场景与体感变化，形成可对比的反馈档案。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">材</div>
+        <h3>材质与安全优先</h3>
+        <p>我们优先采用医用级硅胶与通过第三方检测的水性润滑配方。试用员会在盲测阶段标记气味、粘腻度、清洗难度等指标，帮助筛选更安心的方案。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">隐</div>
+        <h3>隐私是全流程底线</h3>
+        <p>申请信息加密存储，试用包裹使用无标识外箱与中性面单。体验笔记发布前由编辑做脱敏处理，试用员可随时申请撤回自己的内容。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">研</div>
+        <h3>反馈直通研发会议</h3>
+        <p>每月汇总的试用报告会在产品评审会上逐条过审，被采纳的建议会标注在迭代说明里，试用员可在后台查看自己意见的落地进度。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">伴</div>
+        <h3>陪伴式沟通支持</h3>
+        <p>每位试用员对应一位体验顾问，负责解答使用疑问、协助填写记录表。遇到不适或疑问时，可以在 24 小时内得到回应。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">长</div>
+        <h3>长期成长通道</h3>
+        <p>连续参与三个周期的试用员可申请加入深度体验小组，参与新品共创与线下沙龙，优秀笔记作者还会获得年度体验官称号。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="steps" class="alt-bg" aria-labelledby="steps-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">How It Works</span>
+      <h2 id="steps-title">成为情趣试用员的四步流程</h2>
+      <p>整个流程平均 7 个工作日完成审核，不收取任何费用。我们更看重记录习惯与表达真诚度，而不是使用年限。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>提交申请</h3>
+        <p>填写年龄确认、使用偏好与记录习惯问卷，约 5 分钟。成年用户方可申请，信息仅用于匹配产品线。</p>
+      </div>
+      <div class="step">
+        <h3>沟通匹配</h3>
+        <p>体验顾问会进行一次 15 分钟线上沟通，了解你的场景与顾虑，并说明本轮试用产品的品类与注意事项。</p>
+      </div>
+      <div class="step">
+        <h3>收样体验</h3>
+        <p>中性包裹寄送，附赠清洁收纳套装。按记录表完成 30 天体验，中途可随时暂停或退出，无需说明理由。</p>
+      </div>
+      <div class="step">
+        <h3>回访与共创</h3>
+        <p>提交体验笔记后进入回访环节，优秀反馈会进入产品评审，并在迭代说明中署名致谢（可选择匿名）。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="feed" aria-labelledby="feed-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Field Notes</span>
+      <h2 id="feed-title">体验手记：试用员的真实记录</h2>
+      <p>以下手记由试用员授权发布，已做脱敏处理。你可以按品类筛选，或直接搜索关心的话题，看看情趣试用员们怎么说。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="chips" role="group" aria-label="按品类筛选体验手记">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="硅胶" aria-pressed="false">硅胶材质</button>
+        <button class="chip" data-filter="润滑" aria-pressed="false">润滑护理</button>
+        <button class="chip" data-filter="清洁" aria-pressed="false">清洁收纳</button>
+        <button class="chip" data-filter="情侣" aria-pressed="false">情侣共研</button>
+      </div>
+      <div class="search-box">
+        <label for="feedSearch" class="skip">搜索体验手记</label>
+        <input id="feedSearch" type="search" placeholder="搜索关键词，如 清洁、静音、材质" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+
+    <div class="feed" id="feed">
+      <article class="post" data-tags="硅胶 清洁">
+        <img src="https://images.unsplash.com/photo-1584305574647-0cc949a2bb9f?auto=format&fit=crop&w=700&q=70" alt="试用员记录硅胶材质清洁步骤与晾干时间的体验手记配图" width="700" height="438" loading="lazy">
+        <div class="post-body">
+          <div class="post-meta"><span class="badge">硅胶材质</span><span>试用第 3 期</span></div>
+          <h3>医用级硅胶的清洗手感，和想象中不太一样</h3>
+          <p>第一次做情趣试用员，最惊讶的是清洁环节的差异。同标号硅胶，表面处理不同，晾干时间能差一倍。我把每次清洗后的干爽程度按 1—5 分记录，顾问说这组数据已经提交给结构组。</p>
+          <div class="post-actions">
+            <button class="icon-btn like-btn" data-count="86" aria-pressed="false">♡ 有用 <span>86</span></button>
+            <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-link="https://www.yueyinshe.example/notes/3">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-tags="润滑 护理">
+        <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=700&q=70" alt="体验员对比水性润滑配方粘腻度与冲洗便利性的记录照片" width="700" height="438" loading="lazy">
+        <div class="post-body">
+          <div class="post-meta"><span class="badge mint">润滑护理</span><span>试用第 5 期</span></div>
+          <h3>水性配方盲测：粘腻度和保湿时长怎么权衡</h3>
+          <p>这一轮拿到三支无标签样品，我按早晚两个时段分别记录。A 号清爽但两小时后需要补涂，C 号保湿更久却偏粘。作为情趣试用员，我学会用更具体的词描述体感，而不是只说好或不好。</p>
+          <div class="post-actions">
+            <button class="icon-btn like-btn" data-count="132" aria-pressed="false">♡ 有用 <span>132</span></button>
+            <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-link="https://www.yueyinshe.example/notes/5">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-tags="清洁 情侣">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=70" alt="情侣试用员共同整理清洁收纳盒与体验记录表的居家场景" width="700" height="438" loading="lazy">
+        <div class="post-body">
+          <div class="post-meta"><span class="badge">情侣共研</span><span>试用第 2 期</span></div>
+          <h3>两个人一起做试用员，沟通反而更轻松了</h3>
+          <p>我们申请的是情侣共研组，需要各自独立填表再交叉讨论。第一次发现彼此对「安静」的定义差很多，后来一起约定了噪音分贝的参考标准。这种记录方式让沟通变得具体，也少了很多猜测。</p>
+          <div class="post-actions">
+            <button class="icon-btn like-btn" data-count="204" aria-pressed="false">♡ 有用 <span>204</span></button>
+            <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-link="https://www.yueyinshe.example/notes/2">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-tags="清洁 硅胶">
+        <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=700&q=70" alt="体验员展示清洁收纳盒内部分区与干燥通风摆放方式的照片" width="700" height="438" loading="lazy">
+        <div class="post-body">
+          <div class="post-meta"><span class="badge">清洁收纳</span><span>试用第 4 期</span></div>
+          <h3>收纳盒的分区设计，比外观更值得关注</h3>
+          <p>作为情趣试用员，我把收纳盒拆开看了内部隔层。透气和私密其实是矛盾的，最后我们在记录表里加了一条「静置 30 分钟后盒内湿度」的观察项，这轮反馈被采纳进新版打样。</p>
+          <div class="post-actions">
+            <button class="icon-btn like-btn" data-count="64" aria-pressed="false">♡ 有用 <span>64</span></button>
+            <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-link="https://www.yueyinshe.example/notes/4">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-tags="润滑 硅胶">
+        <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=700&q=70" alt="试用员在记录表中标注硅胶与润滑配方搭配兼容性测试结果" width="700" height="438" loading="lazy">
+        <div class="post-body">
+          <div class="post-meta"><span class="badge mint">搭配测试</span><span>试用第 6 期</span></div>
+          <h3>硅胶遇到润滑配方，兼容性要单独记录</h3>
+          <p>很多新手忽略的一点：不同配方对硅胶表面的影响不同。我在 30 天里固定同一件产品，只更换润滑方案，把表面变化拍照存档。这组对照图现在成了新人试用员的培训示例。</p>
+          <div class="post-actions">
+            <button class="icon-btn like-btn" data-count="97" aria-pressed="false">♡ 有用 <span>97</span></button>
+            <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-link="https://www.yueyinshe.example/notes/6">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-tags="情侣 润滑">
+        <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=700&q=70" alt="情侣体验员在客厅交流试用记录表填写方式的温暖画面" width="700" height="438" loading="lazy">
+        <div class="post-body">
+          <div class="post-meta"><span class="badge">情侣共研</span><span>试用第 1 期</span></div>
+          <h3>从不好意思开口，到能一起讨论体验细节</h3>
+          <p>报名情趣试用员之前，我们很少认真聊这些话题。记录表给了我们一个自然的切入口，先各写各的，再对照着讨论。三个月下来，最大的收获不是产品，而是更坦诚的沟通习惯。</p>
+          <div class="post-actions">
+            <button class="icon-btn like-btn" data-count="176" aria-pressed="false">♡ 有用 <span>176</span></button>
+            <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-link="https://www.yueyinshe.example/notes/1">复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="standard" class="alt-bg" aria-labelledby="standard-title">
+  <div class="wrap split">
+    <div>
+      <div class="sec-head" style="margin-bottom:0">
+        <span class="tag">Our Standard</span>
+        <h2 id="standard-title">试用员的选品与记录标准</h2>
+        <p>成为情趣试用员并不等于随意领取产品。每一轮试用都围绕明确的目标展开，我们要求反馈能够回答具体问题，而不是笼统的评价。</p>
+      </div>
+      <ul class="ticks">
+        <li>每轮试用仅开放 1—2 个品类，避免反馈过于分散，便于横向对比。</li>
+        <li>记录表分为体感、清洁、噪音、收纳、情绪五个维度，每周填写一次。</li>
+        <li>所有产品均提供批次与检测报告编号，试用员可申请查看。</li>
+        <li>试用期内如出现不适，体验顾问会第一时间协助停止并处理后续。</li>
+        <li>体验笔记采用统一模板，发布前经编辑脱敏与事实核对。</li>
+        <li>连续参与需间隔至少一个周期，保障体验质量与个人节奏。</li>
+      </ul>
+    </div>
+    <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=70" alt="悦隐社体验中心内整齐摆放的记录表、清洁工具与产品样品的桌面" width="800" height="640" loading="lazy">
+  </div>
+</section>
+
+<section id="voice" aria-labelledby="voice-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Voices</span>
+      <h2 id="voice-title">试用员与顾问的声音</h2>
+      <p>来自不同城市、不同生活节奏的成年用户，构成了我们长期的情趣试用员社群。以下评价来自项目年度回访记录。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <h3>「记录让体验变得可讨论」</h3>
+        <p>以前只能凭感觉判断，现在有了具体的观察项，和顾问沟通时也能说清楚问题在哪。成为情趣试用员之后，我对材质和清洁更在意了。</p>
+        <p style="margin-top:.8rem;font-weight:600;color:var(--brand-deep)">—— 林女士 · 杭州 · 参与 3 期</p>
+      </article>
+      <article class="card">
+        <h3>「隐私处理比预想的更细致」</h3>
+        <p>报名前最担心信息泄露，实际收到的是中性包裹，回访也是通过预约制线上沟通。体验笔记发布前编辑会逐条确认哪些内容可以公开。</p>
+        <p style="margin-top:.8rem;font-weight:600;color:var(--brand-deep)">—— 周先生 · 成都 · 参与 2 期</p>
+      </article>
+      <article class="card">
+        <h3>「反馈真的会改产品」</h3>
+        <p>我提的收纳盒通风问题，在第二代样品里看到了调整。后台能看到意见状态从「已记录」变成「已采纳」，这种被认真对待的感觉很难得。</p>
+        <p style="margin-top:.8rem;font-weight:600;color:var(--brand-deep)">—— 苏女士 · 广州 · 深度体验小组</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="alt-bg" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="sec-head" style="text-align:center;margin-inline:auto">
+      <span class="tag">FAQ</span>
+      <h2 id="faq-title">关于成为情趣试用员，你可能想问</h2>
+      <p style="margin-inline:auto">我们整理了申请过程中最常被问到的七个问题。若仍有疑问，可在申请入口留言，体验顾问会在一个工作日内回复。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>申请成为情趣试用员有年龄限制吗？</summary>
+        <p>有。本项目仅面向年满 18 周岁的成年用户，申请时需完成年龄确认。我们不会向未成年人提供任何产品、试用机会或相关内容。</p>
+      </details>
+      <details>
+        <summary>参与试用需要支付费用或押金吗？</summary>
+        <p>不需要。试用产品与配套清洁套装由品牌承担，全程不收取任何费用，也不要求缴纳押金。若遇任何以项目名义收费的情况，请通过官网渠道核实并举报。</p>
+      </details>
+      <details>
+        <summary>个人信息和试用记录会公开吗？</summary>
+        <p>不会公开身份信息。体验笔记经脱敏后才会发布，姓名、城市、联系方式等均做处理。试用员可自主选择署名、昵称或完全匿名，也可随时申请撤回已发布内容。</p>
+      </details>
+      <details>
+        <summary>没有使用经验，也能成为情趣试用员吗？</summary>
+        <p>可以。我们设有新手组，会优先匹配操作简单、说明清晰的产品，并提供图文指引。比起经验，我们更看重是否愿意认真记录、如实描述感受。</p>
+      </details>
+      <details>
+        <summary>试用周期多长，中途可以退出吗？</summary>
+        <p>标准周期为 30 天，每周填写一次记录表，结束时提交一份体验笔记。中途可随时暂停或退出，无需说明原因，已提交的记录可选择保留或删除。</p>
+      </details>
+      <details>
+        <summary>包裹会暴露内容吗？</summary>
+        <p>不会。所有试用包裹使用无标识外箱、中性面单与常规品名，不含品牌字样与产品图示。物流信息中同样不会出现敏感描述。</p>
+      </details>
+      <details>
+        <summary>我的反馈会被怎样使用？</summary>
+        <p>反馈经汇总后进入月度产品评审会，用于材质调整、结构优化与说明书改写。被采纳的建议会在迭代说明中标注致谢，试用员可在个人后台查看处理进度。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="join" aria-labelledby="join-title">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <span class="tag" style="color:#f3b3ae">Join Us</span>
+        <h2 id="join-title">现在申请，成为下一期情趣试用员</h2>
+        <p>本期开放 60 个名额，覆盖硅胶材质、润滑护理与清洁收纳三个方向。提交申请后，体验顾问会在 7 个工作日内与你联系。我们相信，认真记录的人，值得被认真对待。</p>
+      </div>
+      <div class="cta-actions">
+        <button class="btn btn-primary" id="openJoin">填写申请</button>
+        <button class="btn btn-ghost" id="shareBtn">分享计划</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo" style="margin-bottom:.8rem">
+          <span class="dot" aria-hidden="true"></span>
+          <span>悦隐社<small>YUEYIN · 亲密生活研究所</small></span>
+        </div>
+        <p>悦隐社专注成年用户的亲密生活用品研发与体验研究，通过情趣试用员计划持续收集真实反馈，让产品更安全、更舒适、更值得信任。</p>
+      </div>
+      <div>
+        <h3>项目导航</h3>
+        <ul>
+          <li><a href="#plan">计划说明</a></li>
+          <li><a href="#steps">参与流程</a></li>
+          <li><a href="#feed">体验手记</a></li>
+          <li><a href="#standard">选品标准</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">申请入口</a></li>
+          <li><a href="#voice">试用员声音</a></li>
+          <li><a href="#main">回到顶部内容</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与声明</h3>
+        <p>体验顾问在线时间：周一至周五 10:00—19:00<br>
+        本项目仅面向年满 18 周岁的成年用户，我们倡导理性、尊重与安全的亲密生活观念。</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 悦隐社 YUEYIN · 保留所有权利</span>
+      <span>成年用户专属 · 隐私优先 · 反馈可撤回</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="closeJoin" aria-label="关闭申请弹窗">✕</button>
+    <h3 id="joinModalTitle">申请成为情趣试用员</h3>
+    <p>请填写基本信息，体验顾问会在 7 个工作日内与你联系。提交即表示你已年满 18 周岁并同意隐私说明。</p>
+    <form id="joinForm">
+      <div>
+        <label for="fname">称呼</label>
+        <input id="fname" name="name" type="text" required placeholder="可填写昵称">
+      </div>
+      <div>
+        <label for="femail">联系邮箱</label>
+        <input id="femail" name="email" type="email" required placeholder="用于接收审核结果">
+      </div>
+      <div>
+        <label for="ftype">意向方向</label>
+        <select id="ftype" name="type">
+          <option>硅胶材质体验</option>
+          <option>润滑护理体验</option>
+          <option>清洁收纳体验</option>
+          <option>情侣共研体验</option>
+        </select>
+      </div>
+      <div>
+        <label for="fmsg">补充说明</label>
+        <textarea id="fmsg" name="msg" placeholder="可以简单描述你的记录习惯或关心的问题"></textarea>
+      </div>
+      <p class="hint">我们承诺信息仅用于项目匹配，不会对外提供。</p>
+      <button type="submit" class="btn btn-primary" style="justify-self:start">提交申请</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "name": "悦隐社",
+      "alternateName": "YUEYIN",
+      "description": "面向成年用户的亲密生活用品品牌，长期运营情趣试用员体验官计划。",
+      "url": "https://www.yueyinshe.example/"
+    },
+    {
+      "@type": "WebSite",
+      "name": "悦隐社官方网站",
+      "url": "https://www.yueyinshe.example/",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.yueyinshe.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "申请成为情趣试用员有年龄限制吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "仅面向年满 18 周岁的成年用户，申请时需完成年龄确认。"}
+        },
+        {
+          "@type": "Question",
+          "name": "参与试用需要支付费用或押金吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "不需要，试用产品与配套清洁套装由品牌承担，全程不收取任何费用。"}
+        },
+        {
+          "@type": "Question",
+          "name": "个人信息和试用记录会公开吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "不会公开身份信息，体验笔记经脱敏后才会发布，试用员可随时申请撤回。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* filter */
+  var chips = document.querySelectorAll('.chip');
+  var posts = document.querySelectorAll('.post');
+  var searchInput = document.getElementById('feedSearch');
+  var activeFilter = 'all';
+  var feed = document.getElementById('feed');
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var tags = p.getAttribute('data-tags') || '';
+      var text = p.textContent.toLowerCase();
+      var matchFilter = activeFilter === 'all' || tags.indexOf(activeFilter) > -1;
+      var matchSearch = !q || text.indexOf(q) > -1 || tags.toLowerCase().indexOf(q) > -1;
+      var show = matchFilter && matchSearch;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var old = feed.querySelector('.empty');
+    if(old) old.remove();
+    if(visible === 0){
+      var div = document.createElement('div');
+      div.className = 'empty';
+      div.textContent = '没有找到匹配的体验手记，换个关键词或选择「全部」试试。';
+      feed.appendChild(div);
+    }
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      activeFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    var q = searchInput.value.trim();
+    toast(q ? '已筛选关键词：' + q : '已显示全部体验手记');
+  });
+
+  /* like / save */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'),10);
+    var span = btn.querySelector('span');
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      var next = !liked;
+      btn.setAttribute('aria-pressed', next ? 'true' : 'false');
+      btn.classList.toggle('liked', next);
+      span.textContent = next ? base + 1 : base;
+      toast(next ? '已标记为有帮助，感谢反馈' : '已取消标记');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      var next = !saved;
+      btn.setAttribute('aria-pressed', next ? 'true' : 'false');
+      btn.classList.toggle('saved', next);
+      btn.textContent = next ? '★ 已收藏' : '☆ 收藏';
+      toast(next ? '已加入收藏，可在申请后台查看' : '已取消收藏');
+    });
+  });
+
+  /* copy link */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link');
+      function done(){ toast('链接已复制，可分享给朋友'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ toast('复制失败，请手动选择链接'); });
+      } else {
+        var t = document.createElement('textarea');
+        t.value = link;
+        document.body.appendChild(t);
+        t.select();
+        try{ document.execCommand('copy'); done(); }
+        catch(e){ toast('复制失败，请手动选择链接'); }
+        document.body.removeChild(t);
+      }
+    });
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = 'https://www.yueyinshe.example/';
+    if(navigator.share){
+      navigator.share({title:'成为情趣试用员 · 悦隐社', text:'用真实体验参与产品打磨', url:url}).catch(function(){});
+    } else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('分享链接已复制'); }).catch(function(){ toast('请手动复制浏览器地址分享'); });
+    } else {
+      toast('请手动复制浏览器地址分享');
+    }
+  });
+
+  /* modal */
+  var modal = document.getElementById('joinModal');
+  var openBtn = document.getElementById('openJoin');
+  var closeBtn = document.getElementById('closeJoin');
+  var form = document.getElementById('joinForm');
+  function openModal(){ modal.classList.add('open'); document.getElementById('fname').focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fname').value.trim();
+    closeModal();
+    form.reset();
+    toast((name ? name + '，' : '') + '申请已提交，体验顾问会尽快联系你');
+  });
+
+  /* to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
